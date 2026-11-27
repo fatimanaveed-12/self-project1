@@ -400,6 +400,198 @@
 
 
 
+    <!-- ================= LANDVANTAGE ABOUT SECTION START ================= -->
+<div class="landvantage-about-section">
+  <div class="lv-about-grid">
+    
+    <!-- LEFT SIDE: ABOUT TEXT -->
+    <div class="lv-about-content">
+      <span class="lv-about-tag">About Website</span>
+      <h2>Welcome to <span class="lv-highlight">Landvantage</span></h2>
+      <p>We redefine modern living by crafting premier spaces that balance luxury, functionality, and architectural excellence. Our mission is to transform your vision into exceptional realities, delivering properties that stand out in design and build quality.</p>
+      <p>Whether it's premium residential structures or high-end luxury interiors, our team ensures world-class standards at every step.</p>
+      <!-- Linked Button with Gold Color and Custom URL -->
+      <a href="https://vortexa.rf.gd/about-us/" class="lv-about-btn">Read Our Story</a>
+    </div>
+
+    <!-- RIGHT SIDE: THREE OVERLAPPING FAST-POPPING CIRCLES WITH EXACT USER IMAGE LINKS -->
+    <div class="lv-about-visuals">
+      <div class="lv-circle-container">
+        <!-- Image 1 -->
+        <img src="home7.jpg" alt="Landvantage Exterior" class="lv-circle c-one">
+        <!-- Image 2 -->
+        <img src="home8.jpg" alt="Landvantage Interior" class="lv-circle c-two">
+        <!-- Image 3 -->
+        <img src="home9.jpg" alt="Landvantage Lounge" class="lv-circle c-three">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  /* Container Core & Reset Grid */
+  .landvantage-about-section {
+    width: 100%;
+    padding: 80px 5%;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .lv-about-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  /* Left Side: Typography styling */
+  .lv-about-content .lv-about-tag {
+    color: #000000; /* Pure Black text as requested */
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .lv-about-content h2 {
+    font-size: 38px;
+    color: #0f172a;
+    margin-bottom: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  /* Landvantage Gold Color Highlight */
+  .lv-about-content h2 .lv-highlight {
+    color: #d4af37; /* Premium Gold Accent */
+  }
+
+  .lv-about-content p {
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  /* Button Styling with Requested Colors */
+  .lv-about-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #d4af37; /* Premium Gold Background */
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+  }
+
+  .lv-about-btn:hover {
+    background-color: #b89320; /* Darker rich gold on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+  }
+
+  /* Right Side: Visual Frames and Precise Layer Settings */
+  .lv-about-visuals {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .lv-circle-container {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    height: 400px;
+  }
+
+  .lv-circle {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ffffff;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    /* Total loop time 3s: 1 second per image active sequence */
+    animation: lvFastPopCycle 3s infinite ease-in-out;
+  }
+
+  /* Accurate Half-Overlapping Coordinates */
+  .c-one {
+    top: 10px;
+    left: 5%;
+    animation-delay: 0s;
+  }
+
+  .c-two {
+    top: 90px;
+    right: 5%;
+    animation-delay: 1s; /* Shifts exactly 1s later */
+  }
+
+  .c-three {
+    bottom: 10px;
+    left: 25%;
+    animation-delay: 2s; /* Shifts exactly 2s later */
+  }
+
+  /* Fast 1-Second Pop Logic */
+  @keyframes lvFastPopCycle {
+    0%, 100% {
+      transform: scale(1);
+      z-index: 2;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    }
+    /* Pops up into focus during its dedicated 1-second timeframe */
+    15%, 30% {
+      transform: scale(1.15);
+      z-index: 20;
+      box-shadow: 0 25px 45px rgba(212, 175, 55, 0.25);
+      border-color: #d4af37; /* Pop frame matching your core Gold identity */
+    }
+    /* Drops back down and goes underneath smoothly */
+    45%, 85% {
+      transform: scale(0.95);
+      z-index: 1;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border-color: #ffffff;
+    }
+  }
+
+  /* Responsive Adjustments for Smaller Screens */
+  @media (max-width: 991px) {
+    .lv-about-grid {
+      grid-template-columns: 1fr;
+      gap: 60px;
+      text-align: center;
+    }
+    .lv-circle-container {
+      height: 340px;
+      max-width: 360px;
+    }
+    .lv-circle {
+      width: 180px;
+      height: 180px;
+    }
+    .c-one { left: 5%; }
+    .c-two { right: 5%; top: 70px; }
+    .c-three { left: 25%; bottom: 10px; }
+  }
+</style>
+<!-- ================= LANDVANTAGE ABOUT SECTION END ================= -->
+
+
+
 
     
     
