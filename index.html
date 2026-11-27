@@ -13,12 +13,145 @@
 
 
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LandVantage Hero Section</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Hero Container */
+        .premium-hero {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Full screen height */
+            background-color: #0d1b2a; /* Fallback dark theme color */
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* Button ko bottom center par rakhne ke liye */
+            padding-bottom: 60px; /* Bottom se distance */
+        }
+
+        /* Background Slider Setup */
+        .slider-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0;
+            animation: luxuryFade 15s infinite ease-in-out;
+        }
+
+        /* Teeno Images ke links dynamically embedded hain */
+        .slide:nth-child(1) {
+            background-image: url('https://vortexa.rf.gd/wp-content/uploads/2026/11/home1.jpg.jpeg');
+            animation-delay: 0s;
+        }
+
+        .slide:nth-child(2) {
+            background-image: url('https://vortexa.rf.gd/wp-content/uploads/2026/11/home2.jpg.jpeg');
+            animation-delay: 5s;
+        }
+
+        .slide:nth-child(3) {
+            background-image: url('https://vortexa.rf.gd/wp-content/uploads/2026/11/home3.jpg.jpeg');
+            animation-delay: 10s;
+        }
+
+        /* Premium 3-Image Fade Animation (Total 15 seconds) */
+        @keyframes luxuryFade {
+            0% { opacity: 0; transform: scale(1); }
+            5% { opacity: 1; }
+            33.33% { opacity: 1; }
+            38.33% { opacity: 0; transform: scale(1.03); } /* Light zoom effect for premium feel */
+            100% { opacity: 0; }
+        }
+
+        /* Gold Styling for Booking Button */
+        .premium-booking-btn {
+            position: relative;
+            z-index: 10;
+            display: inline-block;
+            padding: 16px 40px;
+            font-family: 'Playfair Display', 'Segoe UI', serif;
+            font-size: 1.15rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #0b1528; /* Dark elegant text */
+            background: linear-gradient(135deg, #f3d078 0%, #c59b27 100%); /* Luxury Gold Gradient */
+            text-decoration: none;
+            border-radius: 4px; /* Classic sharp premium look */
+            border: 1px solid #b38715;
+            box-shadow: 0 4px 20px rgba(197, 155, 39, 0.4);
+            transition: all 0.4s ease;
+            text-transform: uppercase;
+        }
+
+        .premium-booking-btn:hover {
+            background: linear-gradient(135deg, #c59b27 0%, #f3d078 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(197, 155, 39, 0.6);
+            color: #000000;
+        }
+
+        /* Mobile Screen Adjustment */
+        @media (max-width: 768px) {
+            .premium-hero {
+                height: 60vh; /* Mobile par ratio sahi rakhne ke liye height adjust ki hai */
+                padding-bottom: 30px;
+            }
+            .premium-booking-btn {
+                padding: 12px 28px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="premium-hero">
+        <!-- Fade Animation Slides -->
+        <div class="slider-wrapper">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+
+        <!-- Gold Booking Button Overlay -->
+        <a href="#booking-section" class="premium-booking-btn">Book a Consultation</a>
+    </section>
+
+</body>
+</html>
 
     
 
-    <!-- Section 2 ka code yahan paste karein -->
 
-    <!-- Section 3 ka code yahan paste karein -->
+
+
+
+
+
+    
+    
 
 </body>
 </html>
