@@ -145,6 +145,257 @@
     
 
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LandVantage - Premium Compact Cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b1320; /* LandVantage Dark Premium Theme */
+            color: #ffffff;
+            padding: 40px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Header */
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #f3d078 0%, #c59b27 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            color: #a0aec0;
+            font-size: 1rem;
+        }
+
+        /* Compact Grid Layout */
+        .property-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 20px; /* Adjusted space since button is removed */
+        }
+
+        /* Property Card with White Background for Solid Black Text */
+        .property-card {
+            background: #ffffff; 
+            border: 1px solid rgba(197, 155, 39, 0.25);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .property-card:hover {
+            transform: translateY(-5px);
+            border-color: #c59b27;
+            box-shadow: 0 10px 25px rgba(197, 155, 39, 0.25);
+        }
+
+        /* Reduced Height Image Box */
+        .card-image-box {
+            position: relative;
+            height: 180px; 
+            overflow: hidden;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+
+        .property-card:hover .card-img {
+            transform: scale(1.05);
+        }
+
+        /* Luxury Gold Badges */
+        .status-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            padding: 5px 12px;
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+            z-index: 5;
+        }
+
+        .badge-sale { 
+            background: linear-gradient(135deg, #f3d078 0%, #c59b27 100%); 
+            color: #0b1320; 
+        } 
+        .badge-rent { 
+            background: #0b1320; 
+            color: #f3d078;
+            border: 1px solid #c59b27;
+        } 
+
+        /* Card Content with Solid Black Text */
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-content h3 {
+            font-size: 1.25rem;
+            color: #000000; 
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        /* Price Accent in Solid Black */
+        .card-content .price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #000000; 
+            margin-bottom: 12px;
+        }
+
+        .card-content p {
+            color: #2d3748; /* Dark charcoal for readability */
+            font-size: 0.88rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        /* Elegant Minimal Features */
+        .card-features {
+            display: flex;
+            gap: 8px;
+            margin-top: auto;
+            flex-wrap: wrap;
+        }
+
+        .feature-badge {
+            background: rgba(0, 0, 0, 0.05);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: #000000; 
+            border: 1px solid rgba(0, 0, 0, 0.15);
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 992px) {
+            .property-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .property-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2>Our Featured Property</h2>
+            <p>Explore our handpicked premium listings available for sale and rent</p>
+        </div>
+
+        <!-- Property Cards Grid Wrapper -->
+        <div class="property-grid">
+            
+            <!-- Card 1: home4.jpg (For Sale) -->
+            <div class="property-card">
+                <div class="card-image-box">
+                    <span class="status-badge badge-sale">For Sale</span>
+                    <div class="card-img" style="background-image: url(home4.jpg);"></div>
+                </div>
+                <div class="card-content">
+                    <h3>The Grand Oasis Villa</h3>
+                    <div class="price">$1,250,000</div>
+                    <p>An architectural masterpiece featuring modern layouts, premium structures, and elegant aesthetics.</p>
+                    <div class="card-features">
+                        <span class="feature-badge">5 Beds</span>
+                        <span class="feature-badge">6 Baths</span>
+                        <span class="feature-badge">Pool</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: home5.jpg (For Rent) -->
+            <div class="property-card">
+                <div class="card-image-box">
+                    <span class="status-badge badge-rent">For Rent</span>
+                    <div class="card-img" style="background-image: url(home5.jpg);"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Skyline Modern Estate</h3>
+                    <div class="price">$4,500 / mo</div>
+                    <p>Experience luxury living in this fully integrated modern home, offering smart automation and design.</p>
+                    <div class="card-features">
+                        <span class="feature-badge">4 Beds</span>
+                        <span class="feature-badge">4 Baths</span>
+                        <span class="feature-badge">Smart Home</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: home6.jpg (Exclusive Sale) -->
+            <div class="property-card">
+                <div class="card-image-box">
+                    <span class="status-badge badge-sale">Exclusive Sale</span>
+                    <div class="card-img" style="background-image: url(home6.jpg');"></div>
+                </div>
+                <div class="card-content">
+                    <h3>The LandVantage Pinnacle</h3>
+                    <div class="price">$2,100,000</div>
+                    <p>Our top tier luxury property option curated perfectly for high-end styling and premium investments.</p>
+                    <div class="card-features">
+                        <span class="feature-badge">6 Beds</span>
+                        <span class="feature-badge">7 Baths</span>
+                        <span class="feature-badge">Garden</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
 
 
 
