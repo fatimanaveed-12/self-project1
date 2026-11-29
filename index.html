@@ -1363,7 +1363,74 @@
       
       
       
-      
+
+
+
+
+
+
+
+
+<style>
+/* CSS Code */
+.lv-footer { background-color: #1c1c1c; color: #e0e0e0; padding: 60px 20px 20px 20px; font-family: sans-serif; margin-top: 50px; }
+.lv-footer-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.lv-footer-col h3 { color: #ffffff; font-size: 18px; margin-bottom: 20px; }
+.lv-footer-logo { color: #ffffff; font-size: 24px; font-weight: 700; margin-bottom: 15px; }
+.lv-footer-text { font-size: 14px; line-height: 1.6; color: #b3b3b3; }
+.lv-footer-links { list-style: none; padding: 0; margin: 0; }
+.lv-footer-links li { margin-bottom: 12px; font-size: 14px; }
+.lv-footer-links a { color: #b3b3b3; text-decoration: none; }
+.lv-footer-links a:hover { color: #3498db; }
+.lv-footer-search-form { display: flex; flex-direction: column; gap: 10px; }
+.lv-footer-search-input { width: 100%; padding: 10px; border: 1px solid #333; border-radius: 4px; background-color: #2a2a2a; color: #fff; box-sizing: border-box; }
+.lv-footer-search-btn { background-color: #3498db; color: #fff; border: none; padding: 10px; border-radius: 4px; cursor: pointer; font-weight: 600; }
+.lv-footer-bottom { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #2d2d2d; font-size: 13px; color: #777; }
+@media (max-width: 992px) { .lv-footer-container { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .lv-footer-container { grid-template-columns: 1fr; } }
+</style>
+
+<footer class="lv-footer">
+    <div class="lv-footer-container">
+        <div class="lv-footer-col">
+            <h2 class="lv-footer-logo">Landvantage</h2>
+            <p class="lv-footer-text">Find your dream property with Landvantage. We connect you with the best real estate opportunities.</p>
+        </div>
+        <div class="lv-footer-col">
+            <h3>Quick Links</h3>
+            <ul class="lv-footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Property</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Agents</a></li>
+            </ul>
+        </div>
+        <div class="lv-footer-col">
+            <h3>Contact Us</h3>
+            <ul class="lv-footer-links">
+                <li>Email: info@landvantage.com</li>
+                <li>Phone: +1 234 567 890</li>
+                <li>Location: USA</li>
+            </ul>
+        </div>
+        <div class="lv-footer-col">
+            <h3>Search Properties</h3>
+            <form class="lv-footer-search-form" action="/" method="get">
+                <input type="text" placeholder="Search here..." name="s" class="lv-footer-search-input">
+                <button type="submit" class="lv-footer-search-btn">Search</button>
+            </form>
+        </div>
+    </div>
+    <div class="lv-footer-bottom">
+        <p>© 2026 Landvantage. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+
+
+
+          
       
       </body>
 </html>
