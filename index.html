@@ -13,31 +13,129 @@
 
 
 
-<!-- LandVantage Header Start -->
-<header class="lv-header">
-  <div class="lv-container">
-    <!-- Website Logo / Name -->
-    <a href="#" class="lv-logo">Land<span>Vantage</span></a>
 
-    <!-- Mobile Menu Toggle Button (Checkbox Hack - No JS Needed) -->
-    <input type="checkbox" id="lv-menu-toggle" class="lv-menu-toggle">
-    <label for="lv-menu-toggle" class="lv-hamburger">&#9776;</label>
 
-    <!-- Navigation Menus -->
-    <nav class="lv-nav">
-      <ul class="lv-nav-list">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#feature-property">Feature Property</a></li>
-        <li><a href="#rental-property">Rental Property</a></li>
-      </ul>
-    </nav>
+<!-- LandVantage Single Block Header Start -->
+<style>
+  .lv-custom-navbar {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    width: 100% !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1) !important;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 99999 !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    box-sizing: border-box !important;
+  }
+
+  .lv-nav-wrapper {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 16px 24px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+
+  .lv-brand-title {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    color: #111111 !important;
+    text-decoration: none !important;
+    letter-spacing: -0.5px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .lv-brand-highlight {
+    color: #2e8b57 !important;
+    font-weight: 800 !important;
+  }
+
+  .lv-menu-links {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 30px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .lv-link-item {
+    color: #222222 !important;
+    text-decoration: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    background: transparent !important;
+    padding: 5px 0 !important;
+    transition: color 0.3s ease !important;
+  }
+
+  .lv-link-item:hover {
+    color: #2e8b57 !important;
+  }
+
+  .lv-nav-check, .lv-mobile-icon {
+    display: none !important;
+  }
+
+  @media (max-width: 768px) {
+    .lv-mobile-icon {
+      display: block !important;
+      font-size: 28px !important;
+      color: #111111 !important;
+      cursor: pointer !important;
+    }
+
+    .lv-menu-links {
+      display: none !important;
+      flex-direction: column !important;
+      width: 100% !important;
+      background-color: #ffffff !important;
+      position: absolute !important;
+      top: 100% !important;
+      left: 0 !important;
+      padding: 20px !important;
+      gap: 15px !important;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1) !important;
+    }
+
+    .lv-nav-check:checked ~ .lv-menu-links {
+      display: flex !important;
+    }
+  }
+</style>
+
+<div class="lv-custom-navbar">
+  <div class="lv-nav-wrapper">
+    <!-- Left Side: Bold Website Name -->
+    <a href="#" class="lv-brand-title">Land<span class="lv-brand-highlight">Vantage</span></a>
+
+    <!-- Mobile Menu Button -->
+    <input type="checkbox" id="lv-nav-check" class="lv-nav-check">
+    <label for="lv-nav-check" class="lv-mobile-icon">&#9776;</label>
+
+    <!-- Right Side: Menus -->
+    <div class="lv-menu-links">
+      <a href="#home" class="lv-link-item">Home</a>
+      <a href="#about" class="lv-link-item">About</a>
+      <a href="#feature-property" class="lv-link-item">Feature Property</a>
+      <a href="#rental-property" class="lv-link-item">Rental Property</a>
+    </div>
   </div>
-</header>
-<!-- LandVantage Header End -->
+</div>
+<!-- LandVantage Single Block Header End -->
 
 
 
+
+
+
+    
 
 
 
