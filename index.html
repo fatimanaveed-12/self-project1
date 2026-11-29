@@ -923,10 +923,8 @@
 
 
 
-    
-    
-    <!-- Sale Section (Paste below the Rental Section) -->
-<section class="vortexa-section" style="padding-top: 20px; border-top: 1px solid #eeeeee;">
+    <!-- Sale Section with Gold & Black Popup Form -->
+<section id="feature-property" class="vortexa-section" style="padding-top: 20px; border-top: 1px solid #eeeeee;">
     <h2 class="vortexa-title">PROPERTIES FOR SALE</h2>
     <p class="vortexa-subtitle">Invest in your future with our luxury houses available for purchase</p>
 
@@ -934,7 +932,7 @@
         <!-- Sale Card 1 -->
         <div class="vortexa-card">
             <div class="vortexa-img-box">
-                <img src="home15.jpg" alt="1 Kanal Luxury Mansion">
+                <img src="home15.jpg" alt="1 Kanal Luxury Mansion" loading="lazy">
                 <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
             </div>
             <div class="vortexa-details">
@@ -944,7 +942,7 @@
                 </div>
                 <div>
                     <div class="vortexa-price">Rs. 6.50 Crore <span>/ Total</span></div>
-                    <button class="vortexa-btn">Book Visit</button>
+                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('1 Kanal Ultra-Modern Mansion')">Book Visit</button>
                 </div>
             </div>
         </div>
@@ -952,7 +950,7 @@
         <!-- Sale Card 2 -->
         <div class="vortexa-card">
             <div class="vortexa-img-box">
-                <img src="home14.jpg" alt="5 Marla Cottage Villa">
+                <img src="home14.jpg" alt="5 Marla Cottage Villa" loading="lazy">
                 <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
             </div>
             <div class="vortexa-details">
@@ -962,7 +960,7 @@
                 </div>
                 <div>
                     <div class="vortexa-price">Rs. 1.85 Crore <span>/ Total</span></div>
-                    <button class="vortexa-btn">Book Visit</button>
+                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('5 Marla Solar Cottage Villa')">Book Visit</button>
                 </div>
             </div>
         </div>
@@ -970,7 +968,7 @@
         <!-- Sale Card 3 -->
         <div class="vortexa-card">
             <div class="vortexa-img-box">
-                <img src="home13.jpg" alt="10 Marla Designer House">
+                <img src="home13.jpg" alt="10 Marla Designer House" loading="lazy">
                 <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
             </div>
             <div class="vortexa-details">
@@ -980,12 +978,179 @@
                 </div>
                 <div>
                     <div class="vortexa-price">Rs. 3.40 Crore <span>/ Total</span></div>
-                    <button class="vortexa-btn">Book Visit</button>
+                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('10 Marla Designer Smart House')">Book Visit</button>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
+<!-- Gold & Black Booking Popup Form -->
+<style>
+  .lv-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 999999;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .lv-modal-box {
+    background-color: #0d0d0d;
+    border: 2px solid #D4AF37;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 420px;
+    padding: 28px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25);
+    color: #ffffff;
+  }
+
+  .lv-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    font-size: 26px;
+    color: #D4AF37;
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+  }
+
+  .lv-modal-title {
+    margin: 0 0 6px 0;
+    color: #D4AF37;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .lv-modal-sub {
+    margin: 0 0 20px 0;
+    color: #cccccc;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .lv-form-group {
+    margin-bottom: 15px;
+  }
+
+  .lv-form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #D4AF37;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .lv-form-group input,
+  .lv-form-group textarea {
+    width: 100%;
+    padding: 11px 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+  }
+
+  .lv-form-group input:focus,
+  .lv-form-group textarea:focus {
+    border-color: #D4AF37;
+  }
+
+  .lv-submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #D4AF37, #b59224);
+    color: #0a0a0a;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 5px;
+    transition: opacity 0.3s ease;
+  }
+
+  .lv-submit-btn:hover {
+    opacity: 0.9;
+  }
+</style>
+
+<div id="lvBookingModal" class="lv-modal-overlay">
+  <div class="lv-modal-box">
+    <span class="lv-close-btn" onclick="closeLvBookingForm()">&times;</span>
+    <h3 class="lv-modal-title">Book a Property Visit</h3>
+    <p class="lv-modal-sub">Fill in your details and our LandVantage agent will contact you.</p>
+
+    <form id="lvVisitForm" onsubmit="submitLvForm(event)">
+      <div class="lv-form-group">
+        <label>Selected Property</label>
+        <input type="text" id="lvSelectedProperty" readonly style="color: #D4AF37; font-weight: bold;">
+      </div>
+
+      <div class="lv-form-group">
+        <label>Your Full Name</label>
+        <input type="text" id="lvUserName" placeholder="Enter your name" required>
+      </div>
+
+      <div class="lv-form-group">
+        <label>Phone / WhatsApp Number</label>
+        <input type="tel" id="lvUserPhone" placeholder="e.g. 0300-1234567" required>
+      </div>
+
+      <div class="lv-form-group">
+        <label>Preferred Visit Date</label>
+        <input type="date" id="lvVisitDate" required>
+      </div>
+
+      <button type="submit" class="lv-submit-btn">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openLvBookingForm(propertyName) {
+    document.getElementById('lvSelectedProperty').value = propertyName;
+    document.getElementById('lvBookingModal').style.display = 'flex';
+  }
+
+  function closeLvBookingForm() {
+    document.getElementById('lvBookingModal').style.display = 'none';
+  }
+
+  function submitLvForm(event) {
+    event.preventDefault();
+    const prop = document.getElementById('lvSelectedProperty').value;
+    const name = document.getElementById('lvUserName').value;
+    alert('Thank you ' + name + '! Your visit request for "' + prop + '" has been received. We will contact you soon.');
+    document.getElementById('lvVisitForm').reset();
+    closeLvBookingForm();
+  }
+
+  // Close popup if user clicks outside the box
+  window.onclick = function(event) {
+    const modal = document.getElementById('lvBookingModal');
+    if (event.target === modal) {
+      closeLvBookingForm();
+    }
+  }
+</script>
+
 
 
 
