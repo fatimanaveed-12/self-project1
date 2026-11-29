@@ -927,15 +927,22 @@
 
 
 
-<!-- LandVantage Properties For Sale (Complete Grid + Black & Gold Form) -->
+<!-- LandVantage Properties For Sale (Light White-Grey Background + Black & Gold Form) -->
 <style>
-  /* Isolated Grid & Cards CSS */
+  /* Full-width Light White-Grey Wrapper */
+  .lv-sale-wrapper {
+    background-color: #f8f9fa !important;
+    width: 100% !important;
+    padding: 50px 0 !important;
+    border-top: 1px solid #e5e7eb !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    box-sizing: border-box !important;
+  }
+
   .lv-sale-section {
     max-width: 1200px !important;
-    margin: 40px auto !important;
-    padding: 30px 20px !important;
-    border-top: 1px solid #eeeeee !important;
-    font-family: 'Segoe UI', Arial, sans-serif !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
     box-sizing: border-box !important;
   }
 
@@ -951,7 +958,7 @@
   .lv-sale-subtitle {
     text-align: center !important;
     font-size: 16px !important;
-    color: #666666 !important;
+    color: #555555 !important;
     margin: 0 0 35px 0 !important;
   }
 
@@ -966,10 +973,10 @@
 
   .lv-sale-card {
     background: #ffffff !important;
-    border: 1px solid #e5e5e5 !important;
+    border: 1px solid #e2e8f0 !important;
     border-radius: 12px !important;
     overflow: hidden !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
     display: flex !important;
     flex-direction: column !important;
     transition: transform 0.3s ease !important;
@@ -984,7 +991,7 @@
     width: 100% !important;
     height: 220px !important;
     overflow: hidden !important;
-    background-color: #f4f4f4 !important;
+    background-color: #eeeeee !important;
   }
 
   .lv-sale-img-box img {
@@ -1013,6 +1020,7 @@
     flex-direction: column !important;
     justify-content: space-between !important;
     flex-grow: 1 !important;
+    background-color: #ffffff !important;
   }
 
   .lv-sale-details h3 {
@@ -1059,7 +1067,6 @@
     color: #0a0a0a !important;
   }
 
-  /* Responsive for Tablet & Mobile */
   @media (max-width: 992px) {
     .lv-sale-grid {
       grid-template-columns: repeat(2, 1fr) !important;
@@ -1075,210 +1082,180 @@
   /* Gold & Black Popup Form CSS */
   .lv-modal-overlay {
     display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.85);
-    z-index: 999999;
-    justify-content: center;
-    align-items: center;
-    font-family: 'Segoe UI', Arial, sans-serif;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.85) !important;
+    z-index: 9999999 !important;
+    justify-content: center !important;
+    align-items: center !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
   }
 
   .lv-modal-box {
-    background-color: #0d0d0d;
-    border: 2px solid #D4AF37;
-    border-radius: 12px;
-    width: 90%;
-    max-width: 420px;
-    padding: 28px;
-    position: relative;
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25);
-    color: #ffffff;
+    background-color: #0d0d0d !important;
+    border: 2px solid #D4AF37 !important;
+    border-radius: 12px !important;
+    width: 90% !important;
+    max-width: 420px !important;
+    padding: 28px !important;
+    position: relative !important;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3) !important;
+    color: #ffffff !important;
+    box-sizing: border-box !important;
   }
 
   .lv-close-btn {
-    position: absolute;
-    top: 14px;
-    right: 18px;
-    font-size: 26px;
-    color: #D4AF37;
-    cursor: pointer;
-    font-weight: bold;
-    line-height: 1;
+    position: absolute !important;
+    top: 14px !important;
+    right: 18px !important;
+    font-size: 28px !important;
+    color: #D4AF37 !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+    line-height: 1 !important;
   }
 
   .lv-modal-title {
-    margin: 0 0 6px 0;
-    color: #D4AF37;
-    font-size: 22px;
-    font-weight: 700;
-    text-align: center;
-    text-transform: uppercase;
+    margin: 0 0 6px 0 !important;
+    color: #D4AF37 !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
   }
 
   .lv-modal-sub {
-    margin: 0 0 20px 0;
-    color: #cccccc;
-    font-size: 13px;
-    text-align: center;
+    margin: 0 0 20px 0 !important;
+    color: #cccccc !important;
+    font-size: 13px !important;
+    text-align: center !important;
   }
 
   .lv-form-group {
-    margin-bottom: 15px;
+    margin-bottom: 15px !important;
+    text-align: left !important;
   }
 
   .lv-form-group label {
-    display: block;
-    margin-bottom: 6px;
-    color: #D4AF37;
-    font-size: 13px;
-    font-weight: 600;
+    display: block !important;
+    margin-bottom: 6px !important;
+    color: #D4AF37 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
   }
 
   .lv-form-group input {
-    width: 100%;
-    padding: 11px 12px;
-    background-color: #1a1a1a;
-    border: 1px solid #444444;
-    border-radius: 6px;
-    color: #ffffff;
-    font-size: 14px;
-    box-sizing: border-box;
-    outline: none;
+    width: 100% !important;
+    padding: 11px 12px !important;
+    background-color: #1a1a1a !important;
+    border: 1px solid #444444 !important;
+    border-radius: 6px !important;
+    color: #ffffff !important;
+    font-size: 14px !important;
+    box-sizing: border-box !important;
+    outline: none !important;
   }
 
   .lv-form-group input:focus {
-    border-color: #D4AF37;
+    border-color: #D4AF37 !important;
   }
 
   .lv-submit-btn {
-    width: 100%;
-    padding: 12px;
-    background: linear-gradient(135deg, #D4AF37, #b59224);
-    color: #0a0a0a;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: 700;
-    cursor: pointer;
-    text-transform: uppercase;
-    margin-top: 5px;
+    width: 100% !important;
+    padding: 12px !important;
+    background: linear-gradient(135deg, #D4AF37, #b59224) !important;
+    color: #0a0a0a !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    text-transform: uppercase !important;
+    margin-top: 5px !important;
   }
 </style>
 
-<section id="feature-property" class="lv-sale-section">
-    <h2 class="lv-sale-title">PROPERTIES FOR SALE</h2>
-    <p class="lv-sale-subtitle">Invest in your future with our luxury houses available for purchase</p>
+<div id="feature-property" class="lv-sale-wrapper">
+  <section class="lv-sale-section">
+      <h2 class="lv-sale-title">PROPERTIES FOR SALE</h2>
+      <p class="lv-sale-subtitle">Invest in your future with our luxury houses available for purchase</p>
 
-    <div class="lv-sale-grid">
-        <!-- Sale Card 1 -->
-        <div class="lv-sale-card">
-            <div class="lv-sale-img-box">
-                <img src="home15.jpg" alt="1 Kanal Luxury Mansion" loading="lazy">
-                <span class="lv-sale-badge">For Sale</span>
-            </div>
-            <div class="lv-sale-details">
-                <div>
-                    <h3>1 Kanal Ultra-Modern Mansion</h3>
-                    <p class="lv-sale-location">📍 DHA Phase 6, Main Boulevard</p>
-                </div>
-                <div>
-                    <div class="lv-sale-price">Rs. 6.50 Crore <span>/ Total</span></div>
-                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('1 Kanal Ultra-Modern Mansion')">Book Visit</button>
-                </div>
-            </div>
-        </div>
+      <div class="lv-sale-grid">
+          <!-- Sale Card 1 -->
+          <div class="lv-sale-card">
+              <div class="lv-sale-img-box">
+                  <img src="home15.jpg" alt="1 Kanal Luxury Mansion" loading="lazy">
+                  <span class="lv-sale-badge">For Sale</span>
+              </div>
+              <div class="lv-sale-details">
+                  <div>
+                      <h3>1 Kanal Ultra-Modern Mansion</h3>
+                      <p class="lv-sale-location">📍 DHA Phase 6, Main Boulevard</p>
+                  </div>
+                  <div>
+                      <div class="lv-sale-price">Rs. 6.50 Crore <span>/ Total</span></div>
+                      <button type="button" class="lv-sale-btn lv-book-trigger" data-property="1 Kanal Ultra-Modern Mansion">Book Visit</button>
+                  </div>
+              </div>
+          </div>
 
-        <!-- Sale Card 2 -->
-        <div class="lv-sale-card">
-            <div class="lv-sale-img-box">
-                <img src="home14.jpg" alt="5 Marla Cottage Villa" loading="lazy">
-                <span class="lv-sale-badge">For Sale</span>
-            </div>
-            <div class="lv-sale-details">
-                <div>
-                    <h3>5 Marla Solar Cottage Villa</h3>
-                    <p class="lv-sale-location">📍 Bahria Town, Sector C</p>
-                </div>
-                <div>
-                    <div class="lv-sale-price">Rs. 1.85 Crore <span>/ Total</span></div>
-                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('5 Marla Solar Cottage Villa')">Book Visit</button>
-                </div>
-            </div>
-        </div>
+          <!-- Sale Card 2 -->
+          <div class="lv-sale-card">
+              <div class="lv-sale-img-box">
+                  <img src="home14.jpg" alt="5 Marla Cottage Villa" loading="lazy">
+                  <span class="lv-sale-badge">For Sale</span>
+              </div>
+              <div class="lv-sale-details">
+                  <div>
+                      <h3>5 Marla Solar Cottage Villa</h3>
+                      <p class="lv-sale-location">📍 Bahria Town, Sector C</p>
+                  </div>
+                  <div>
+                      <div class="lv-sale-price">Rs. 1.85 Crore <span>/ Total</span></div>
+                      <button type="button" class="lv-sale-btn lv-book-trigger" data-property="5 Marla Solar Cottage Villa">Book Visit</button>
+                  </div>
+              </div>
+          </div>
 
-        <!-- Sale Card 3 -->
-        <div class="lv-sale-card">
-            <div class="lv-sale-img-box">
-                <img src="home13.jpg" alt="10 Marla Designer House" loading="lazy">
-                <span class="lv-sale-badge">For Sale</span>
-            </div>
-            <div class="lv-sale-details">
-                <div>
-                    <h3>10 Marla Designer Smart House</h3>
-                    <p class="lv-sale-location">📍 Johar Town, Executive Block</p>
-                </div>
-                <div>
-                    <div class="lv-sale-price">Rs. 3.40 Crore <span>/ Total</span></div>
-                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('10 Marla Designer Smart House')">Book Visit</button>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+          <!-- Sale Card 3 -->
+          <div class="lv-sale-card">
+              <div class="lv-sale-img-box">
+                  <img src="home13.jpg" alt="10 Marla Designer House" loading="lazy">
+                  <span class="lv-sale-badge">For Sale</span>
+              </div>
+              <div class="lv-sale-details">
+                  <div>
+                      <h3>10 Marla Designer Smart House</h3>
+                      <p class="lv-sale-location">📍 Johar Town, Executive Block</p>
+                  </div>
+                  <div>
+                      <div class="lv-sale-price">Rs. 3.40 Crore <span>/ Total</span></div>
+                      <button type="button" class="lv-sale-btn lv-book-trigger" data-property="10 Marla Designer Smart House">Book Visit</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+</div>
 
 <!-- Gold & Black Booking Popup Form -->
 <div id="lvBookingModal" class="lv-modal-overlay">
   <div class="lv-modal-box">
-    <span class="lv-close-btn" onclick="closeLvBookingForm()">&times;</span>
+    <span id="lvCloseModal" class="lv-close-btn">&times;</span>
     <h3 class="lv-modal-title">Book a Property Visit</h3>
     <p class="lv-modal-sub">Fill in your details and our LandVantage agent will contact you.</p>
 
-    <form id="lvVisitForm" onsubmit="submitLvForm(event)">
+    <form id="lvVisitForm">
       <div class="lv-form-group">
         <label>Selected Property</label>
-        <input type="text" id="lvSelectedProperty" readonly style="color: #D4AF37; font-weight: bold;">
+        <input type="text" id="lvSelectedProperty" readonly style="color: #D4AF37 !important; font-weight: bold !important;">
       </div>
 
       <div class="lv-form-group">
         <label>Your Full Name</label>
-        <input type="text" id="lvUserName" placeholder="Enter your name" required>
-      </div>
-
-      <div class="lv-form-group">
-        <label>Phone / WhatsApp Number</label>
-        <input type="tel" id="lvUserPhone" placeholder="e.g. 0300-1234567" required>
-      </div>
-
-      <div class="lv-form-group">
-        <label>Preferred Visit Date</label>
-        <input type="date" id="lvVisitDate" required>
-      </div>
-
-      <button type="submit" class="lv-submit-btn">Confirm Booking</button>
-    </form>
-  </div>
-</div>
-
-<script>
-  function openLvBookingForm(propertyName) {
-    document.getElementById('lvSelectedProperty').value = propertyName;
-    document.getElementById('lvBookingModal').style.display = 'flex';
-  }
-
-  function closeLvBookingForm() {
-    document.getElementById('lvBookingModal').style.display = 'none';
-  }
-
-  function submitLvForm(event) {
-    event.preventDefault();
-    const prop = document.getElementById('lvSelectedProperty').value;
-    const name = document.getElementById('lvUserName').value;
-
-
 
 
 
