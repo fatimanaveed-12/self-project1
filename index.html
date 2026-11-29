@@ -923,70 +923,156 @@
 
 
 
-    <!-- Sale Section with Gold & Black Popup Form -->
-<section id="feature-property" class="vortexa-section" style="padding-top: 20px; border-top: 1px solid #eeeeee;">
-    <h2 class="vortexa-title">PROPERTIES FOR SALE</h2>
-    <p class="vortexa-subtitle">Invest in your future with our luxury houses available for purchase</p>
+   
 
-    <div class="vortexa-grid">
-        <!-- Sale Card 1 -->
-        <div class="vortexa-card">
-            <div class="vortexa-img-box">
-                <img src="home15.jpg" alt="1 Kanal Luxury Mansion" loading="lazy">
-                <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
-            </div>
-            <div class="vortexa-details">
-                <div>
-                    <h3>1 Kanal Ultra-Modern Mansion</h3>
-                    <p class="vortexa-location">📍 DHA Phase 6, Main Boulevard</p>
-                </div>
-                <div>
-                    <div class="vortexa-price">Rs. 6.50 Crore <span>/ Total</span></div>
-                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('1 Kanal Ultra-Modern Mansion')">Book Visit</button>
-                </div>
-            </div>
-        </div>
 
-        <!-- Sale Card 2 -->
-        <div class="vortexa-card">
-            <div class="vortexa-img-box">
-                <img src="home14.jpg" alt="5 Marla Cottage Villa" loading="lazy">
-                <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
-            </div>
-            <div class="vortexa-details">
-                <div>
-                    <h3>5 Marla Solar Cottage Villa</h3>
-                    <p class="vortexa-location">📍 Bahria Town, Sector C</p>
-                </div>
-                <div>
-                    <div class="vortexa-price">Rs. 1.85 Crore <span>/ Total</span></div>
-                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('5 Marla Solar Cottage Villa')">Book Visit</button>
-                </div>
-            </div>
-        </div>
 
-        <!-- Sale Card 3 -->
-        <div class="vortexa-card">
-            <div class="vortexa-img-box">
-                <img src="home13.jpg" alt="10 Marla Designer House" loading="lazy">
-                <span class="vortexa-badge" style="background-color: #D4AF37; color: #0a0a0a;">For Sale</span>
-            </div>
-            <div class="vortexa-details">
-                <div>
-                    <h3>10 Marla Designer Smart House</h3>
-                    <p class="vortexa-location">📍 Johar Town, Executive Block</p>
-                </div>
-                <div>
-                    <div class="vortexa-price">Rs. 3.40 Crore <span>/ Total</span></div>
-                    <button type="button" class="vortexa-btn" onclick="openLvBookingForm('10 Marla Designer Smart House')">Book Visit</button>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Gold & Black Booking Popup Form -->
+<!-- LandVantage Properties For Sale (Complete Grid + Black & Gold Form) -->
 <style>
+  /* Isolated Grid & Cards CSS */
+  .lv-sale-section {
+    max-width: 1200px !important;
+    margin: 40px auto !important;
+    padding: 30px 20px !important;
+    border-top: 1px solid #eeeeee !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    box-sizing: border-box !important;
+  }
+
+  .lv-sale-title {
+    text-align: center !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    color: #111111 !important;
+    margin: 0 0 8px 0 !important;
+    letter-spacing: 0.5px !important;
+  }
+
+  .lv-sale-subtitle {
+    text-align: center !important;
+    font-size: 16px !important;
+    color: #666666 !important;
+    margin: 0 0 35px 0 !important;
+  }
+
+  /* 3-Column Grid Layout */
+  .lv-sale-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 25px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .lv-sale-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e5e5 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    transition: transform 0.3s ease !important;
+  }
+
+  .lv-sale-card:hover {
+    transform: translateY(-5px) !important;
+  }
+
+  .lv-sale-img-box {
+    position: relative !important;
+    width: 100% !important;
+    height: 220px !important;
+    overflow: hidden !important;
+    background-color: #f4f4f4 !important;
+  }
+
+  .lv-sale-img-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+
+  .lv-sale-badge {
+    position: absolute !important;
+    top: 12px !important;
+    left: 12px !important;
+    background-color: #D4AF37 !important;
+    color: #0a0a0a !important;
+    padding: 5px 12px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    border-radius: 4px !important;
+    text-transform: uppercase !important;
+  }
+
+  .lv-sale-details {
+    padding: 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    flex-grow: 1 !important;
+  }
+
+  .lv-sale-details h3 {
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    color: #111111 !important;
+    margin: 0 0 8px 0 !important;
+  }
+
+  .lv-sale-location {
+    font-size: 14px !important;
+    color: #666666 !important;
+    margin: 0 0 18px 0 !important;
+  }
+
+  .lv-sale-price {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    color: #111111 !important;
+    margin-bottom: 14px !important;
+  }
+
+  .lv-sale-price span {
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    color: #777777 !important;
+  }
+
+  .lv-sale-btn {
+    width: 100% !important;
+    padding: 12px !important;
+    background-color: #111111 !important;
+    color: #D4AF37 !important;
+    border: 1px solid #D4AF37 !important;
+    border-radius: 6px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+  }
+
+  .lv-sale-btn:hover {
+    background-color: #D4AF37 !important;
+    color: #0a0a0a !important;
+  }
+
+  /* Responsive for Tablet & Mobile */
+  @media (max-width: 992px) {
+    .lv-sale-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .lv-sale-grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+
+  /* Gold & Black Popup Form CSS */
   .lv-modal-overlay {
     display: none;
     position: fixed;
@@ -1031,7 +1117,6 @@
     font-weight: 700;
     text-align: center;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
   }
 
   .lv-modal-sub {
@@ -1053,8 +1138,7 @@
     font-weight: 600;
   }
 
-  .lv-form-group input,
-  .lv-form-group textarea {
+  .lv-form-group input {
     width: 100%;
     padding: 11px 12px;
     background-color: #1a1a1a;
@@ -1066,8 +1150,7 @@
     outline: none;
   }
 
-  .lv-form-group input:focus,
-  .lv-form-group textarea:focus {
+  .lv-form-group input:focus {
     border-color: #D4AF37;
   }
 
@@ -1083,14 +1166,71 @@
     cursor: pointer;
     text-transform: uppercase;
     margin-top: 5px;
-    transition: opacity 0.3s ease;
-  }
-
-  .lv-submit-btn:hover {
-    opacity: 0.9;
   }
 </style>
 
+<section id="feature-property" class="lv-sale-section">
+    <h2 class="lv-sale-title">PROPERTIES FOR SALE</h2>
+    <p class="lv-sale-subtitle">Invest in your future with our luxury houses available for purchase</p>
+
+    <div class="lv-sale-grid">
+        <!-- Sale Card 1 -->
+        <div class="lv-sale-card">
+            <div class="lv-sale-img-box">
+                <img src="home15.jpg" alt="1 Kanal Luxury Mansion" loading="lazy">
+                <span class="lv-sale-badge">For Sale</span>
+            </div>
+            <div class="lv-sale-details">
+                <div>
+                    <h3>1 Kanal Ultra-Modern Mansion</h3>
+                    <p class="lv-sale-location">📍 DHA Phase 6, Main Boulevard</p>
+                </div>
+                <div>
+                    <div class="lv-sale-price">Rs. 6.50 Crore <span>/ Total</span></div>
+                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('1 Kanal Ultra-Modern Mansion')">Book Visit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sale Card 2 -->
+        <div class="lv-sale-card">
+            <div class="lv-sale-img-box">
+                <img src="home14.jpg" alt="5 Marla Cottage Villa" loading="lazy">
+                <span class="lv-sale-badge">For Sale</span>
+            </div>
+            <div class="lv-sale-details">
+                <div>
+                    <h3>5 Marla Solar Cottage Villa</h3>
+                    <p class="lv-sale-location">📍 Bahria Town, Sector C</p>
+                </div>
+                <div>
+                    <div class="lv-sale-price">Rs. 1.85 Crore <span>/ Total</span></div>
+                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('5 Marla Solar Cottage Villa')">Book Visit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sale Card 3 -->
+        <div class="lv-sale-card">
+            <div class="lv-sale-img-box">
+                <img src="home13.jpg" alt="10 Marla Designer House" loading="lazy">
+                <span class="lv-sale-badge">For Sale</span>
+            </div>
+            <div class="lv-sale-details">
+                <div>
+                    <h3>10 Marla Designer Smart House</h3>
+                    <p class="lv-sale-location">📍 Johar Town, Executive Block</p>
+                </div>
+                <div>
+                    <div class="lv-sale-price">Rs. 3.40 Crore <span>/ Total</span></div>
+                    <button type="button" class="lv-sale-btn" onclick="openLvBookingForm('10 Marla Designer Smart House')">Book Visit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gold & Black Booking Popup Form -->
 <div id="lvBookingModal" class="lv-modal-overlay">
   <div class="lv-modal-box">
     <span class="lv-close-btn" onclick="closeLvBookingForm()">&times;</span>
@@ -1137,26 +1277,12 @@
     event.preventDefault();
     const prop = document.getElementById('lvSelectedProperty').value;
     const name = document.getElementById('lvUserName').value;
-    alert('Thank you ' + name + '! Your visit request for "' + prop + '" has been received. We will contact you soon.');
-    document.getElementById('lvVisitForm').reset();
-    closeLvBookingForm();
-  }
-
-  // Close popup if user clicks outside the box
-  window.onclick = function(event) {
-    const modal = document.getElementById('lvBookingModal');
-    if (event.target === modal) {
-      closeLvBookingForm();
-    }
-  }
-</script>
 
 
 
 
 
-
-
+    
 
     
 </body>
